@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Portfólio</title>
+	<meta name="description" content="Portfólio de Rafael Duarte - Desenvolvedor Web">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+	<header class="site-header" id="topo">
+		<div class="container nav">
+			<a href="#hero" class="brand">Meu Portfólio</a>
+			<nav class="menu" aria-label="Navegação primária">
+				<button class="hamburger" id="btnMenu" aria-label="Abrir menu" aria-expanded="false">
+					<span></span><span></span><span></span>
+				</button>
+				<ul id="navList">
+					<li><a class="nav-link active" href="#hero">Início</a></li>
+					<li><a class="nav-link" href="#sobre">Sobre Mim</a></li>
+					<li><a class="nav-link" href="#formacao">Formação</a></li>
+					<li><a class="nav-link" href="#experience">Experiência</a></li>
+					<li><a class="nav-link" href="#portfolio">Portfólio</a></li>
+					<li><a class="nav-link" href="#contato">Contato</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	
+  <!-- Hero -->
+	<section class="hero gradient" id="hero">
+		<div class="container hero-inner">
+			<h1>Olá, eu sou <span class="text-gradient">Rafael Duarte</span></h1>
+			<p class="subtitle">
+				<span id="tagline">Desenvolvedor Fullstack</span>
+				<span class="muted">— Maxbot</span>
+			</p>
+			
+			<div class="hero-cta">
+				<a href="#contato" class="btn btn-primary">Entre em Contato</a>
+				<a href="#portfolio" class="btn btn-ghost">Ver Portfólio</a>
+			</div>
+		</div>
+	</section>
+	
+  <!-- Conheça Mais -->
+	<section class="features">
+		<div class="container">
+			<h2 class="section-title">Conheça Mais</h2>
+			
+			<div class="grid cards-4">
+				<article class="card">
+					<div class="card-emoji" aria-hidden="true">👨‍💻</div>
+					<h3>Sobre Mim</h3>
+					<p>Sou Rafael Duarte, desenvolvedor fullstack em crescimento. Gosto de aprender, criar soluções úteis e evoluir sempre.</p>
+				</article>
+				
+				<article class="card">
+					<div class="card-emoji" aria-hidden="true">🎓</div>
+					<h3>Formação</h3>
+					<p>Formação em Técnico em Informática pelo IFSul e atualmente cursando Bacharelado em Engenharia de Software pela UNINTER, sempre em busca de aprimorar meus conhecimentos e aplicar na prática o que aprendo.</p>
+				</article>
+				
+				<article class="card">
+					<div class="card-emoji" aria-hidden="true">🧩</div>
+					<h3>Portfólio</h3>
+					<p>Ainda construindo meus projetos pessoais, mas tenho bastante experiência real em desenvolvimento.</p>
+				</article>
+				
+				<article class="card">
+					<div class="card-emoji" aria-hidden="true">📫</div>
+					<h3>Contato</h3>
+					<p>Email, WhatsApp e redes sociais para conversar.</p>
+				</article>
+			</div>
+		</div>
+	</section>
+	
+  <!-- Sobre Mim -->
+	<section class="section" id="sobre">
+		<div class="container">
+			<div class="about">
+				<div class="avatar" aria-hidden="true">RD</div>
+				<div class="about-content">
+					<h2>Quem sou eu?</h2>
+					<p id="bio">
+						Sou desenvolvedor fullstack em transição do nível júnior para pleno, com experiência principalmente em backend (PHP) e interesse em tecnologias modernas como Node.js. Gosto de resolver problemas práticos e desafiadores, criando soluções que otimizem processos e facilitem a vida de usuários, sempre buscando aplicar boas práticas de programação e arquitetura de sistemas.
+					</p>
+					<div class="pill-row">
+						<span class="pill">Inovação</span>
+						<span class="pill">Colaboração</span>
+						<span class="pill">Excelência</span>
+					</div>
+				</div>
+			</div>
+
+			<h3 class="subsection-title">Meus Hobbies e Interesses</h3>
+			<div class="grid cards-3">
+				<article class="card"><div class="card-emoji">🧠</div><h4>Programação</h4><p>Explorar novas techs e crescer como profissional.</p></article>
+				<article class="card"><div class="card-emoji">✈️</div><h4>Viagens</h4><p>Conhecer pessoas e novas perspectivas. </p></article>
+				<article class="card"><div class="card-emoji">📚</div><h4>Leitura</h4><p>Literatura, ciência e religião.</p></article>
+			</div>
+		</div>
+	</section>
+	
+	<!-- Formação Educacional -->
+	<section class="section section-alt" id="formacao">
+		<div class="container">
+			<div class="section-header gradient green">
+				<h2>Formação Educacional</h2>
+				<p class="muted">Minha jornada de aprendizado e desenvolvimento</p>
+			</div>
+			
+			<h3 class="subsection-title">Educação</h3>
+			<div class="timeline">
+				<article class="timeline-item">
+					<div class="icon">🎓</div>
+					<div class="content">
+						<h4 class="item-title">Ensino médio técnico em Informática <span class="muted">— IFSul</span></h4>
+						<div class="meta">2020 – 2023</div>
+					</div>
+				</article>
+				
+				<article class="timeline-item">
+					<div class="icon">🎓</div>
+					<div class="content">
+						<h4 class="item-title">Bacharelado em Eng. de Software <span class="muted">— UNINTER</span></h4>
+						<div class="meta">2025 – Cursando</div>
+					</div>
+				</article>
+			</div>
+			
+			<h3 class="subsection-title">Certificações & Cursos</h3>
+			<div class="grid cards-3">
+				<article class="card"><div class="card-emoji">🧾</div><h4>JavaScript Completo ES6+</h4><p class="muted">Origamid • 2021</p></article>
+				<article class="card"><div class="card-emoji">🧾</div><h4>CSS Avançado - Posicionamento</h4><p class="muted">Origamid • 2021</p></article>
+			</div>
+			
+			<h3 class="subsection-title">Idiomas</h3>
+			<div class="langs">
+				<div class="lang"><span class="dot br">BR</span><div><strong>Português</strong><div class="bar"><span style="width:100%"></span></div></div></div>
+				<div class="lang"><span class="dot us">US</span><div><strong>Inglês</strong><div class="bar"><span style="width:60%"></span></div></div></div>
+			</div>
+		</div>
+	</section>
+	
+	<!-- Experiencia -->
+	<section class="section" id="experience">
+		<div class="container">
+			<div class="section-header gradient teal">
+				<h2>Experiência Profissional</h2>
+				<p class="muted">Minha jornada de trabalho como desenvolvedor</p>
+			</div>
+
+			<div class="timeline">
+				<!-- Maxbot -->
+				<article class="timeline-item">
+					<div class="icon">🤖</div>
+					<div class="content">
+						<h4 class="item-title">Full Stack Developer 
+							<span class="muted">— Maxbot</span>
+						</h4>
+						<div class="meta">Jul 2024 – o momento · Remoto</div>
+						<ul>
+							<li>Implementei e integrei chatbot de atendimento 24/7 via APIs REST/Webhooks, reduzindo atendimentos repetitivos e aumentando autosserviço.</li>
+							<li>Entreguei bots interativos baseados em fluxos, aumentando completude de jornadas e reduzindo abandono.</li>
+							<li>Automatizei coleta de dados, geração de leads e notificações, eliminando tarefas manuais.</li>
+							<li>Expandi operação para múltiplos canais (WhatsApp, Instagram, Telegram), aumentando cobertura.</li>
+						</ul>
+					</div>
+				</article>
+
+				<!-- TMW Telecom -->
+				<article class="timeline-item">
+					<div class="icon">💻</div>
+					<div class="content">
+						<h4 class="item-title">Full Stack Developer 
+							<span class="muted">— TMW TELECOM</span>
+						</h4>
+						<div class="meta">Dez 2022 – Jul 2024 · Charqueadas, RS</div>
+						<ul>
+							<li>Otimizei consultas SQL com até 35% menos tempo de execução, revisando planos e aplicando índices.</li>
+							<li>Automatizei fluxos internos com CRON, economizando ~15h/mês em rotinas manuais.</li>
+							<li>Projetei microsserviços de inventário e movimentação, aumentando rastreabilidade e reduzindo erros.</li>
+							<li>Desenvolvi módulos ERP (ponto, frota, almoxarifado), reduzindo custos em ~10%.</li>
+						</ul>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+  <!-- Portfólio -->
+	<section class="section" id="portfolio">
+		<div class="container">
+			<div class="section-header gradient pink">
+				<h2>Meu Portfólio</h2>
+			</div>
+
+			<h3 class="subsection-title">Projetos Desenvolvidos</h3>
+			<div class="grid projects">
+				<article class="project-card">
+					<h4>Linkedin</h4>
+					<p class="muted">Perfil profissional no LinkedIn, destacando experiências, habilidades e projetos</p>
+					<div class="project-actions">
+						<a class="btn btn-ghost" href="https://www.linkedin.com/in/rafael-duarte-399940224/" target="_blank" rel="noreferrer">Ver</a>
+					</div>
+				</article>
+				
+				<article class="project-card">
+					<h4>Github</h4>
+					<p class="muted">Repositórios de projetos, experimentos e contribuições.</p>
+					<div class="project-actions">
+						<a class="btn btn-ghost" href="https://github.com/RafaelD23" target="_blank" rel="noreferrer">Ver</a>
+					</div>
+				</article>
+			</div>
+			
+			<h3 class="subsection-title">Habilidades Técnicas</h3>
+			<div class="skills grid cards-4">
+				<article class="card">
+					<div class="card-emoji">🎨</div>
+					<h4>Frontend</h4>
+					<p class="muted">JavaScript • React • Vue • jQuery</p>
+				</article>
+				<article class="card">
+					<div class="card-emoji">🧰</div>
+					<h4>Backend</h4>
+					<p class="muted">Node.js (Express, Fastify) • PHP (Laravel)</p>
+				</article>
+				<article class="card">
+					<div class="card-emoji">🗄️</div>
+					<h4>Banco de Dados</h4>
+					<p class="muted">PostgreSQL • MongoDB • MySQL</p>
+				</article>
+				<article class="card">
+					<div class="card-emoji">🚀</div>
+					<h4>DevOps</h4>
+					<p class="muted">Docker • CI/CD</p>
+				</article>
+			</div>
+
+			<div class="cta-collab">
+				<h3>Interessado em Colaborar?</h3>
+				<p class="muted">Aberto a novos projetos e desafios. Vamos conversar!</p>
+				<div class="cta-actions">
+					<a href="#contato" class="btn btn-primary">Entre em Contato</a>
+					<a href="https://github.com/RafaelD23" class="btn btn-ghost" target="_blank" rel="noreferrer">Ver GitHub</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+  <!-- Contato -->
+	<section class="section section-alt" id="contato">
+		<div class="container">
+			<div class="section-header gradient teal">
+				<h2>Entre em Contato</h2>
+				<p class="muted">Vamos conversar sobre seu próximo projeto</p>
+			</div>
+			
+			<div class="contact-grid">
+				<form id="contactForm" class="contact-form" novalidate>
+					<label for="nome">Nome Completo *</label>
+					<input id="nome" name="nome" type="text" placeholder="Seu nome" required />
+					
+					<label for="email">Email *</label>
+					<input id="email" name="email" type="email" placeholder="seu.email@exemplo.com" required />
+					
+					<label for="mensagem">Mensagem *</label>
+					<textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-me sobre seu projeto..." required></textarea>
+					
+					<button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+					<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+				</form>
+				
+				<aside class="contact-info">
+					<ul class="list">
+						<li>📧 <strong>Email:</strong> <a href="mailto:duarterafaelmm@gmail.com">duarterafaelmm@gmail.com</a></li>
+						<li>💬 <strong>WhatsApp:</strong> <span>(51) 98509-96555</span></li>
+					</ul>
+					<div class="note">
+						<strong>Disponibilidade</strong>
+						<p class="muted">Respondo geralmente em até 24 horas úteis.</p>
+					</div>
+					
+					<div class="socials">
+						<a class="social" aria-label="LinkedIn" href="https://www.linkedin.com/in/rafael-duarte-399940224/" target="_blank" rel="noreferrer">in</a>
+						<a class="social" aria-label="GitHub" href="https://github.com/RafaelD23" target="_blank" rel="noreferrer">gh</a>
+					</div>
+				</aside>
+			</div>
+	</section>
+	
+	<!-- Footer -->
+	<footer class="footer">
+		<div class="container">
+			<p>© <span id="year">2025</span> Rafael Duarte. Desenvolvido com HTML, CSS e JavaScript.</p>
+		</div>
+	</footer>
+	
+	<script src="script.js"></script>
+</body>
+</html>
